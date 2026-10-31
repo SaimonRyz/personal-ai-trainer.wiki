@@ -2,11 +2,11 @@ Personal AI Trainer — экспериментальная локальная а
 
 Альфа не является медицинским сервисом или готовым универсальным тренером. Часть функций присутствует в коде, но ещё нуждается в проверке в реальном пользовательском диалоге. Известные ограничения описаны отдельно.
 
-- [[Problem-and-Vision|Проблема и видение]] — зачем существует проект.
-- [[Alpha-Capabilities|Что есть в альфе]] — реализованные области и границы проверки.
-- [[Using-the-Trainer|Как пользоваться]] — установка, запуск и чат.
-- [[Architecture|Архитектура]] — взаимодействие Codex, MCP, API и БД.
-- [[Data-Model|Модель данных]] — какие предметные сведения хранит система.
-- [[Known-Limitations|Известные ограничения]] — что пока не работает или не входит в альфу.
+- [Проблема и видение](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Problem-and-Vision) — зачем существует проект.
+- [Что есть в альфе](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Alpha-Capabilities) — реализованные области и границы проверки.
+- [Как пользоваться](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Using-the-Trainer) — установка, запуск и чат.
+- [Архитектура](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Architecture) — взаимодействие Codex, MCP, API и БД.
+- [Модель данных](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Data-Model) — какие предметные сведения хранит система.
+- [Известные ограничения](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Known-Limitations) — что пока не работает или не входит в альфу.
 
 Исходный код и инструкция установки: [основной репозиторий](https://github.com/SaimonRyz/personal-ai-trainer). В репозитории пока нет выбранной лицензии: публичная доступность кода сама по себе не предоставляет разрешения на его использование, изменение или распространение.

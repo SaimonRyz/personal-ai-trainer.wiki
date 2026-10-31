@@ -1,9 +1,9 @@
 ### Personal AI Trainer
 
-- [[Personal-AI-Trainer|Главная]]
-- [[Problem-and-Vision|Проблема и видение]]
-- [[Alpha-Capabilities|Что есть в альфе]]
-- [[Using-the-Trainer|Как пользоваться]]
-- [[Architecture|Архитектура]]
-- [[Data-Model|Модель данных]]
-- [[Known-Limitations|Известные ограничения]]
+- [Главная](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Personal-AI-Trainer)
+- [Проблема и видение](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Problem-and-Vision)
+- [Что есть в альфе](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Alpha-Capabilities)
+- [Как пользоваться](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Using-the-Trainer)
+- [Архитектура](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Architecture)
+- [Модель данных](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Data-Model)
+- [Известные ограничения](https://github.com/SaimonRyz/personal-ai-trainer/wiki/Known-Limitations)
